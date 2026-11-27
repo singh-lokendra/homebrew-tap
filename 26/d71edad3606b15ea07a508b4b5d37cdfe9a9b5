@@ -1,0 +1,21 @@
+Formula/yt-clip.rb
+  s_e725c90557209d::t_921e5338f5e476 2,4-5,20-26
+README.md
+  s_e725c90557209d::t_ab83beec3b31c0 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "26d71edad3606b15ea07a508b4b5d37cdfe9a9b5",
+  "prompts": {},
+  "sessions": {
+    "s_e725c90557209d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "849785bf-f623-4eea-8e69-e445d901dbf6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Lokendra Singh <lokendra.singh@1mg.com>"
+    }
+  }
+}
