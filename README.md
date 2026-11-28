@@ -24,4 +24,4 @@ brew install --build-from-source singh-lokendra/tap/secret && brew test singh-lo
 
 ## License
 
-Every formula here installs GPL-3.0 software; see each source repo's `LICENSE`.
+This tap is GPL-3.0 (see [LICENSE](LICENSE)), and so is every formula it installs.
