@@ -1,0 +1,23 @@
+Formula/login-items.rb
+  s_e4c6652cf38504::t_0a0bc1fb557510 1-20
+Formula/secret.rb
+  s_e4c6652cf38504::t_60f580bcff421e 6
+Formula/yt-clip.rb
+  s_e4c6652cf38504::t_4326e58d89ebc7 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e13a2eeb4f46cc2013d9f0e762cbd2a44298f4d3",
+  "prompts": {},
+  "sessions": {
+    "s_e4c6652cf38504": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aec4b390-b3ed-4d44-8322-91f57cf3fb0f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Lokendra Singh <lokendra.singh@1mg.com>"
+    }
+  }
+}
