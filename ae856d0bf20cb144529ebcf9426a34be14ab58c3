@@ -1,0 +1,19 @@
+Formula/login-items.rb
+  s_e4c6652cf38504::t_5225157845c10d 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e5ee6d9f4185932639aace5e91135cdeda05d88b",
+  "prompts": {},
+  "sessions": {
+    "s_e4c6652cf38504": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aec4b390-b3ed-4d44-8322-91f57cf3fb0f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Lokendra Singh <lokendras1998@gmail.com>"
+    }
+  }
+}
