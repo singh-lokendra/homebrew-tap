@@ -1,0 +1,19 @@
+README.md
+  s_e4c6652cf38504::t_af3fc3bd2cebfc 6,13,24-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "650da7d0f80b3e18432637fcd120979aa96f1169",
+  "prompts": {},
+  "sessions": {
+    "s_e4c6652cf38504": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aec4b390-b3ed-4d44-8322-91f57cf3fb0f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Lokendra Singh <lokendras1998@gmail.com>"
+    }
+  }
+}
