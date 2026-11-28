@@ -1,0 +1,19 @@
+Formula/secret.rb
+  s_e4c6652cf38504::t_4eb74bfe66cb9b 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1413e62aec3395e335c0374ded8e58ed25641f9e",
+  "prompts": {},
+  "sessions": {
+    "s_e4c6652cf38504": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aec4b390-b3ed-4d44-8322-91f57cf3fb0f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Lokendra Singh <lokendra.singh@1mg.com>"
+    }
+  }
+}
