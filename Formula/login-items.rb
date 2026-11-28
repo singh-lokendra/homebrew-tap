@@ -2,7 +2,7 @@ class LoginItems < Formula
   desc "List, disable and enable macOS login items, LaunchAgents and LaunchDaemons"
   homepage "https://github.com/singh-lokendra/login-items"
   url "https://github.com/singh-lokendra/login-items/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "06cd8f3dfe074555af31bbffb36ba57d9fafe196173931968dd92860d8ad8334"
+  sha256 "4345f367821fcd41af3cf1050b3bc4db1a16c96be8fc7205b365f0a48c723fa7"
   license "GPL-3.0-only"
   head "https://github.com/singh-lokendra/login-items.git", branch: "main"
 
