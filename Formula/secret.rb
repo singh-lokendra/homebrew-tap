@@ -3,7 +3,7 @@ class Secret < Formula
   homepage "https://github.com/singh-lokendra/secret"
   url "https://github.com/singh-lokendra/secret/archive/refs/tags/v0.1.0.tar.gz"
   sha256 "f20f717ad70b1c7a9ee6b65deb9ba3f4f432db41f8be6e3667f73b18542196c6"
-  license :cannot_represent
+  license "GPL-3.0-only"
   head "https://github.com/singh-lokendra/secret.git", branch: "master"
 
   depends_on "age"

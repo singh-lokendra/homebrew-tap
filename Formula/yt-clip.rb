@@ -3,7 +3,7 @@ class YtClip < Formula
   homepage "https://github.com/singh-lokendra/yt-clip"
   url "https://github.com/singh-lokendra/yt-clip/archive/refs/tags/v0.2.0.tar.gz"
   sha256 "643056d957b84a763a7da65997b1cd8a79075a8dcd1d301c0f8427c5edd86cf6"
-  license :cannot_represent
+  license "GPL-3.0-only"
   head "https://github.com/singh-lokendra/yt-clip.git", branch: "master"
 
   depends_on "deno"
