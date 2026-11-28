@@ -2,7 +2,7 @@ class YtClip < Formula
   desc "Cut a clip out of a YouTube video or local file by start and end time"
   homepage "https://github.com/singh-lokendra/yt-clip"
   url "https://github.com/singh-lokendra/yt-clip/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "643056d957b84a763a7da65997b1cd8a79075a8dcd1d301c0f8427c5edd86cf6"
+  sha256 "e1d3580f38201576613a00b3c974a55ae34e120e0056cc6cb489ac418cdf0ed9"
   license "GPL-3.0-only"
   head "https://github.com/singh-lokendra/yt-clip.git", branch: "master"
 

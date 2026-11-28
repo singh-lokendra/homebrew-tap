@@ -2,7 +2,7 @@ class Secret < Formula
   desc "Sops dotenv vault encrypted to a Secure Enclave key, with a Touch ID cache"
   homepage "https://github.com/singh-lokendra/secret"
   url "https://github.com/singh-lokendra/secret/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "f20f717ad70b1c7a9ee6b65deb9ba3f4f432db41f8be6e3667f73b18542196c6"
+  sha256 "d43bc0419e486b682c335fc9aaf1a40e1d3752dcb3173eab288c5458303d8e8e"
   license "GPL-3.0-only"
   head "https://github.com/singh-lokendra/secret.git", branch: "master"
 
