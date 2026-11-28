@@ -1,0 +1,23 @@
+Formula/secret.rb
+  s_c0818913f4fda1::t_2ee93e709dbc54 1-36
+.gitignore
+  s_c0818913f4fda1::t_3cea53be0ffcc5 1-2
+README.md
+  s_c0818913f4fda1::t_5d8203c08f92ad 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ba7d6d028a2dced10f9706a9fa75725b65825f94",
+  "prompts": {},
+  "sessions": {
+    "s_c0818913f4fda1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2c8dba1b-9e7a-4f94-92bb-669299fbac84",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Lokendra Singh <lokendra.singh@1mg.com>"
+    }
+  }
+}
