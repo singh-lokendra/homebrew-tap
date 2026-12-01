@@ -16,7 +16,7 @@ class YtClip < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/yt-clip --version")
-    assert_match "End must be after start", shell_output("#{bin}/yt-clip x 1:00 0:30 2>&1", 1)
+    assert_match "End must be after start", shell_output("#{bin}/yt-clip https://example.com 1:00 0:30 2>&1", 1)
 
     system Formula["ffmpeg"].bin/"ffmpeg", "-loglevel", "error", "-f", "lavfi",
            "-i", "testsrc=size=160x120:rate=25", "-t", "10", "in.mp4"
